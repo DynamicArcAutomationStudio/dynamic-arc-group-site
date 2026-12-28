@@ -1,0 +1,8 @@
+/* Dynamic Arc Group LLC brand colors (Brand Standards, December 2026) */
+:root {
+  --brand-aubergine: #3B2437; /* Primary identity */
+  --brand-ivory:     #F6F0E7; /* Core background */
+  --brand-copper:    #B86B3A; /* Accent and globe */
+  --brand-taupe:     #B7A79A; /* Supporting neutral */
+  --brand-black:     #1E1A18; /* Text and operations */
+}
